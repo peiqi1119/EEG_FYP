@@ -1,0 +1,29 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# EEG recordings, questionnaires, and other participant data
+data/
+
+# Generated/intermediate analysis outputs
+processed_eeg/
+results/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
