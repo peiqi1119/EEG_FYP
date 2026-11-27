@@ -17,6 +17,9 @@ Thumbs.db
 
 # EEG recordings, questionnaires, and other participant data
 data/
+# Detailed source reports and participant-level implementation notes stay local.
+Report/
+IMPLEMENTATION_TRACKER.md
 
 # Generated/intermediate analysis outputs
 processed_eeg/
