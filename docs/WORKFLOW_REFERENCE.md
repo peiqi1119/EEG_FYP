@@ -358,7 +358,7 @@ confirmation of gender/brain effects. Only 22 independent clusters are available
 robust uncertainty does not repair artifacts or protect mean estimates from
 extreme contamination. Primary data, outputs and model failures stay unchanged.
 
-## Repository status
+## Historical repository status (superseded)
 
 Questionnaire extraction, read-only EEG inventory/matching and preliminary
 raw-signal screening, full-dataset provisional filtering and alternative
@@ -368,7 +368,12 @@ statistics and modelling are not yet implemented. See
 [the aggregate progress summary](../PROGRESS.md) for progress. The detailed
 implementation tracker stays local because it includes participant-level notes.
 
-## Project layout
+## Historical project layout (superseded)
+
+The tree below records the initial layout only; do not recreate these empty
+root placeholders or the old flat Python modules. The current organization is
+documented in the [project map](PROJECT_MAP.md): Python lives in `tactisense/`,
+page assets in `prototype/`, and operation helpers in `scripts/`.
 
 ```text
 .

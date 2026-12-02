@@ -30,6 +30,14 @@ class ProjectStructureTests(unittest.TestCase):
     def test_only_stable_launch_wrappers_remain_at_root(self):
         self.assertEqual({p.name for p in ROOT.glob('*.py')}, {'main.py', 'streamlit_app.py'})
 
+    def test_review_template_and_launch_note_live_in_existing_purpose_folders(self):
+        from tactisense.preprocessing.eeg_review import REVIEW_TEMPLATE
+        self.assertEqual(REVIEW_TEMPLATE, ROOT / 'prototype/review_page.html')
+        self.assertIn('__REVIEW_DATA__', REVIEW_TEMPLATE.read_text(encoding='utf-8'))
+        self.assertTrue((ROOT / 'scripts/start_streamlit.txt').is_file())
+        self.assertFalse((ROOT / 'review_page.html').exists())
+        self.assertFalse((ROOT / 'start_streamlit.txt').exists())
+
     def test_every_package_module_imports_without_running_study_processing(self):
         for path in sorted((ROOT / 'tactisense').rglob('*.py')):
             if path.name == '__init__.py':

@@ -599,3 +599,27 @@ one test uses a discovery-relative fixture import, not because a model test fail
 The Word ZIP/XML, media relationships, preserved references and populated tables
 were checked. Its [build audit](data/derived/report_rewrite_v1/report_build_audit.json)
 records the source hashes. No commit, GitHub upload or source-data deletion occurred.
+
+## Existing-folder cleanup — 2026-12-03
+
+At the investigator's request, organization reuses the existing project folders,
+without making another project or parallel source package. The single
+`tactisense` package already contains ingestion, preprocessing, features,
+analysis, ML and application modules; the two root Python files remain launch
+entry points. Empty root `features`, `preprocessing` and `processed_eeg`
+placeholders were removed after confirming they contained no files.
+
+The optional review template moved to
+[prototype/review_page.html](prototype/review_page.html); its loader and a
+relocation regression test were updated. The existing personal launch note
+moved to [scripts/start_streamlit.txt](scripts/start_streamlit.txt), preserving
+its instructions. The overview and [project map](docs/PROJECT_MAP.md) identify
+current report results separately from historical filter-only records.
+
+All 256 tests passed, and the current ocular-SVR bundle's runtime signature
+validated unchanged. Only regenerable project bytecode caches were cleared;
+the virtual environment, editor settings, original recordings/questionnaires,
+all report versions, numeric models, historical analysis runs and the existing
+Ridge-era JSON export were preserved. Empty folders/caches can be recreated;
+no unique research evidence was deleted. This cleanup has not been committed
+or pushed automatically.

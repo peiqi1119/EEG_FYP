@@ -8,6 +8,27 @@ Python implementation modules live in the `tactisense` package, grouped by purpo
 The root CLI and Streamlit entry points remain stable. Internal imports use the
 package paths below; original data, saved models and historical results stay put.
 
+There is one project root, `EEG_FYP`, and one importable Python package,
+`tactisense`. The package is not a second application folder. Reuse the existing
+purpose folders below; do not maintain duplicate root-level module collections.
+
+## Current report and results: open these first
+
+| Need | Location |
+|---|---|
+| Latest English Word report | [Revised report](../Report/FYP_REPORT_REVISED_DRAFT_v2.docx) |
+| Refreshed RQ2–RQ4 EEG statistics on ocular features | [Report statistics](../data/derived/report_ocular_statistics_v1/) |
+| Questionnaire object findings | [RQ1 outputs](../data/derived/rq1_questionnaire_objects_v1/) |
+| Questionnaire condition and gender findings | [Questionnaire comparisons](../data/derived/questionnaire_condition_gender_v1/) |
+| Current three-model comparison | [Ocular model comparison](../data/derived/ocular_three_model_comparison_v1/) |
+| Current six-SVR application model | [Ocular SVR bundle](../data/derived/prototype_ocular_svr_v1/) |
+| Other private and historical outputs | [Private output index](../data/derived/INDEX.md) |
+
+The JSON in [results/](../results/) is a user-exported prediction, not source code,
+training data, an application folder or a new model. Preserve exports unless the
+user specifically wants their contents removed. Old run folders are not deemed
+duplicates merely because they have similar names.
+
 ### Entry points and application
 
 | File | Responsibility |
@@ -89,20 +110,22 @@ excluding trials or presenting an automated warning as a validated artifact labe
 | [prototype/README.md](../prototype/README.md) | Detailed application guide |
 | [prototype/streamlit.css](../prototype/streamlit.css) | Current Streamlit styling |
 | [prototype/index.html](../prototype/index.html), [app.js](../prototype/app.js), [app.css](../prototype/app.css) | Preserved legacy HTTP assets, not the Streamlit entry point |
-| [review_page.html](../review_page.html) | Optional historical pilot-review page template |
+| [review_page.html](../prototype/review_page.html) | Optional historical pilot-review template, kept with the other page assets |
 | [.streamlit/config.toml](../.streamlit/config.toml) | Current local-server settings and theme; do not commit secrets |
 | [requirements.txt](../requirements.txt) | Existing pinned runtime dependencies |
 | [.gitignore](../.gitignore) | Existing private-data, environment and output exclusions |
 | [PROGRESS.md](../PROGRESS.md) | Aggregate progress with evidence and limitations |
 | [IMPLEMENTATION_TRACKER.md](../IMPLEMENTATION_TRACKER.md) | Detailed local/private tracker; not intended for a public checkout |
-| [start_streamlit.txt](../start_streamlit.txt) | Existing user-owned launch note; left unchanged |
+| [start_streamlit.txt](../scripts/start_streamlit.txt) | Existing user-owned launch note; moved without changing its instructions |
 | [data/](../data/) | Private inputs, local corrections, derived results and numeric model bundles |
 | [Report/](../Report/) | Original report and separate Word drafts; preserved |
 | [results/](../results/) | User-exported demonstration results; preserved |
-| [features/](../features/), [preprocessing/](../preprocessing/), [processed_eeg/](../processed_eeg/) | Existing placeholder/output folders; not the active Python-module locations |
+| [features/](../tactisense/features/), [preprocessing/](../tactisense/preprocessing/) | The only active feature/preprocessing module folders; the empty root placeholders were removed |
 
-Virtual environments, caches and editor settings remain where they were. No
-placeholder folders, temporary user files or export results were deleted.
+The virtual environment and editor settings stay in their existing folders.
+Empty root placeholders and disposable project bytecode caches may be removed;
+the interpreter can regenerate caches. Raw data, historical runs, models,
+reports and exported predictions are not removed as part of source organization.
 
 ## Current data workflow
 

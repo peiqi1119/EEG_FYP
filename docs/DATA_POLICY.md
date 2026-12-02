@@ -17,7 +17,7 @@ do not share recordings, questionnaires, model bundles or exports without the
 appropriate authorization. Chat-only personal explanations are not research
 method descriptions and should not be copied into reports or presentations.
 
-## Do not organize by deleting or overwriting
+## Preserve frozen evidence; remove only confirmed disposable material
 
 Version suffixes represent historical outputs, not necessarily duplicates that
 can be deleted. Keep the current pointer and prior results intact. New runs
@@ -47,6 +47,11 @@ for the separately prepared demo bundle. Read the current
 
 See the local [output index](../data/derived/INDEX.md) for navigation. Do not
 replace individual outputs and then claim old hashes still validate them.
+
+Source organization may remove verified empty placeholders and regenerable
+Python bytecode caches. Keep environments, editor configuration, unique exports,
+original inputs, reports, numeric bundles and versioned research evidence.
+Reuse the existing source and asset folders instead of making parallel trees.
 
 ## Git and source-only collaboration
 

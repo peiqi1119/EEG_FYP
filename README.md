@@ -40,10 +40,11 @@ directly and does not require changes to PowerShell execution policies.
 ## Current analysis and prototype
 
 - All **352 formal trials / 22 participants** remain included, with 128 Hz EEG.
-- Existing research statistics retain their frozen filter-only preprocessing;
-  the separately approved application uses **1–45 Hz filtering, average reference
-  and guarded ocular-candidate processing**. Muscle candidates and every trial
-  are retained. This is experimental processing, not artifact-free certification.
+- The revised report and current application use the frozen ocular branch:
+  **1–45 Hz filtering, average reference and guarded ocular-candidate processing**.
+  Refreshed report statistics are separate from historical filter-only results;
+  the original research pointer remains a preserved snapshot. Muscle candidates
+  and every trial are retained. This is not artifact-free certification.
 - The application now uses **SVR for all six ratings**, selected by six-target
   mean MAE in the fixed ocular-only Ridge/SVR/forest comparison. That small,
   post-comparison advantage is not independent validation of the final choice.
@@ -53,7 +54,7 @@ directly and does not require changes to PowerShell execution policies.
   PLS/Elastic Net comparison did not consistently improve the current policy.
   The app uses the later, guarded ocular-only policy, not the earlier exploratory
   eye-and-muscle removal pilots.
-- The latest verified suite has **255 tests**. Tests establish software behavior,
+- The verified suite is recorded in the [progress log](PROGRESS.md). Tests establish software behavior,
   not emotion-prediction accuracy. See [progress](PROGRESS.md) for evidence.
 
 ## Where things live
@@ -105,6 +106,10 @@ EEG_FYP/
 
 Python implementations are grouped by purpose; root launch commands remain
 compatible. Internal imports now use `tactisense.*` (see the project map).
+`tactisense/` is the single importable source package inside this project, not a
+second project or dataset. Do not create parallel root-level preprocessing or
+feature folders; use the existing package subfolders. Page templates belong in
+`prototype/`, and operation helpers and the personal launch note in `scripts/`.
 Research data, numeric models and historical outputs have not been relocated or
 recomputed. Organization is not a new artifact-cleaning implementation.
 

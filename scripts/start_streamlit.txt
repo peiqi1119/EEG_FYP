@@ -1,0 +1,2 @@
+cd "C:\Users\tpq11\OneDrive\桌面\EEG_FYP"
+& '.venv/Scripts/python.exe' main.py serve-prototype
