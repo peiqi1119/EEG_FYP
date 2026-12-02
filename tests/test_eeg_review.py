@@ -1,6 +1,6 @@
 import unittest
 
-from eeg_review import assess_trial, usable_intervals
+from tactisense.preprocessing.eeg_review import assess_trial, usable_intervals
 
 
 class ReviewTests(unittest.TestCase):

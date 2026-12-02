@@ -3,7 +3,7 @@ import unittest
 import numpy as np
 from scipy import signal
 
-from eeg_pilot import FS, design_filter, filter_recording
+from tactisense.preprocessing.eeg_pilot import FS, design_filter, filter_recording
 
 
 class PilotTests(unittest.TestCase):

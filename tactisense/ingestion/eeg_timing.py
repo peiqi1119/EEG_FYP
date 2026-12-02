@@ -4,7 +4,7 @@ import hashlib
 import json
 import math
 
-from eeg_audit import read_csv, write_csv
+from tactisense.ingestion.eeg_audit import read_csv, write_csv
 
 
 def marker_intervals(events, duration_seconds, rate=128):

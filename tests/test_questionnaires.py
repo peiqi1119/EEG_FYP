@@ -6,7 +6,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
-from main import CONFIRMED_RATINGS, DIMENSIONS, W, extract_document, load_confirmed_ratings, parse_rating, resolve_rating
+from tactisense.ingestion.questionnaires import CONFIRMED_RATINGS, DIMENSIONS, W, extract_document, load_confirmed_ratings, parse_rating, resolve_rating
 
 
 class QuestionnaireTests(unittest.TestCase):

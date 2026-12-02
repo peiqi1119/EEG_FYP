@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from eeg_audit import EEG_CHANNELS, apply_recording_correction, normalise_name, parse_filename, read_edf_header
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, apply_recording_correction, normalise_name, parse_filename, read_edf_header
 
 
 class EEGAuditTests(unittest.TestCase):

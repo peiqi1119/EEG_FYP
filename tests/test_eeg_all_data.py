@@ -7,8 +7,8 @@ from pathlib import Path
 
 import numpy as np
 
-from eeg_all_data import all_periods, run, sha
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.preprocessing.eeg_all_data import all_periods, run, sha
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
 
 
 class AllDataTests(unittest.TestCase):

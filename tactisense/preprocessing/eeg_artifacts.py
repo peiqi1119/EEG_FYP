@@ -6,8 +6,8 @@ from pathlib import Path
 
 import numpy as np
 
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
-from eeg_review import usable_intervals
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.preprocessing.eeg_review import usable_intervals
 
 FS = 128
 THRESHOLDS_UV = (100, 150, 200)

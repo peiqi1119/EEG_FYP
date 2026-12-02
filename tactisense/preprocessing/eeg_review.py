@@ -7,7 +7,7 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
 
 
 CRITERIA = dict(sample_rate_hz=128, minimum_continuous_seconds=2,
@@ -97,7 +97,7 @@ def prepare(pilot, timing_path, output):
                     timing_manifest_sha256=summary["timing_manifest_sha256"], criteria=CRITERIA, trials=trials)
     output.mkdir(parents=True, exist_ok=True)
     (output / "annotations_template.json").write_text(json.dumps(document, indent=2) + "\n", encoding="utf-8")
-    template = (Path(__file__).parent / "review_page.html").read_text(encoding="utf-8")
+    template = (Path(__file__).resolve().parents[2] / "review_page.html").read_text(encoding="utf-8")
     payload = json.dumps(document).replace("</", "<\\/")
     (output / "REVIEW.html").write_text(template.replace("__REVIEW_DATA__", payload), encoding="utf-8")
     print(json.dumps(dict(pilot_trials=len(trials), pending=len(trials), page=str(output / "REVIEW.html")), indent=2))

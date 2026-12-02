@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 
-from eeg_quality import EEG_CHANNELS, load_trial, longest_constant_run, signal_metrics
+from tactisense.preprocessing.eeg_quality import EEG_CHANNELS, load_trial, longest_constant_run, signal_metrics
 
 
 class QualityTests(unittest.TestCase):

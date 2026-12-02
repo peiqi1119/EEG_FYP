@@ -1,6 +1,6 @@
 import unittest
 
-from eeg_timing import marker_intervals, resolve_intervals, select_confirmed_events
+from tactisense.ingestion.eeg_timing import marker_intervals, resolve_intervals, select_confirmed_events
 
 
 class TimingTests(unittest.TestCase):

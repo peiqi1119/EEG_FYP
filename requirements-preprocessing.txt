@@ -1,0 +1,4 @@
+# Optional ICA experiment; the existing application does not import these packages.
+-r requirements.txt
+mne-icalabel==0.10.0
+onnxruntime==1.32.0

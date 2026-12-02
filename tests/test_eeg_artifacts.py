@@ -8,8 +8,8 @@ from pathlib import Path
 
 import numpy as np
 
-from eeg_artifacts import measure_windows, run, scenario, window_bounds
-from eeg_audit import EEG_CHANNELS, write_csv
+from tactisense.preprocessing.eeg_artifacts import measure_windows, run, scenario, window_bounds
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, write_csv
 
 
 class ArtifactScreenTests(unittest.TestCase):

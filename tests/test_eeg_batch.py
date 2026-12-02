@@ -6,8 +6,8 @@ from unittest.mock import patch
 
 import numpy as np
 
-from eeg_batch import process_trial, trial_id, validate_plan
-from eeg_pilot import filter_recording
+from tactisense.preprocessing.eeg_batch import process_trial, trial_id, validate_plan
+from tactisense.preprocessing.eeg_pilot import filter_recording
 
 
 class BatchTests(unittest.TestCase):
@@ -39,7 +39,7 @@ class BatchTests(unittest.TestCase):
             time=np.arange(21*128)/128
             raw=np.tile(4000+20*np.sin(2*np.pi*10*time),(14,1))
             raw[0,8*128:9*128]+=1000
-            with patch("eeg_batch.load_trial",return_value=(raw,[],0)) as reader:
+            with patch("tactisense.preprocessing.eeg_batch.load_trial",return_value=(raw,[],0)) as reader:
                 manifest,metrics,scenarios=process_trial(root,row,dict(duration_seconds="21"),signals)
             reader.assert_called_once_with(root/"test.edf","test-source",21*128)
             with np.load(root/manifest["filtered_file"],allow_pickle=False) as saved:
@@ -51,13 +51,13 @@ class BatchTests(unittest.TestCase):
             self.assertEqual(len(scenarios),6)
             self.assertLessEqual(max(m["stop_sample"] for m in metrics),1792)
             self.assertEqual(hashlib.sha256(marker.read_bytes()).hexdigest(),row["marker_sha256"])
-            with patch("eeg_batch.load_trial",return_value=(raw,[],0)),self.assertRaises(ValueError):
+            with patch("tactisense.preprocessing.eeg_batch.load_trial",return_value=(raw,[],0)),self.assertRaises(ValueError):
                 process_trial(root,row,dict(duration_seconds="21"),signals)
 
     def test_marker_change_stops_before_read_or_write(self):
         with tempfile.TemporaryDirectory() as folder:
             root=Path(folder); (root/"marker.csv").write_text("changed")
-            with patch("eeg_batch.load_trial") as reader,self.assertRaises(ValueError):
+            with patch("tactisense.preprocessing.eeg_batch.load_trial") as reader,self.assertRaises(ValueError):
                 process_trial(root,self.row(),dict(duration_seconds="21"),root)
             reader.assert_not_called()
 

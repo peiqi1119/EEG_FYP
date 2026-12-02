@@ -13,8 +13,8 @@ import numpy as np
 import scipy
 from scipy import signal
 
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
-from eeg_quality import load_trial, signal_metrics
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.preprocessing.eeg_quality import load_trial, signal_metrics
 
 
 FS = 128

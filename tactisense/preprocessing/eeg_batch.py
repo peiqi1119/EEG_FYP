@@ -10,10 +10,10 @@ import mne
 import numpy as np
 import scipy
 
-from eeg_artifacts import FS, THRESHOLDS_UV, PADDING_SAMPLES, measure_windows, scenario
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
-from eeg_pilot import PARAMETERS, filter_recording
-from eeg_quality import load_trial
+from tactisense.preprocessing.eeg_artifacts import FS, THRESHOLDS_UV, PADDING_SAMPLES, measure_windows, scenario
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.preprocessing.eeg_pilot import PARAMETERS, filter_recording
+from tactisense.preprocessing.eeg_quality import load_trial
 
 
 def trial_id(row):

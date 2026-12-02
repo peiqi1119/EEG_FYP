@@ -8,10 +8,10 @@ from pathlib import Path
 
 import numpy as np
 
-from eeg_artifacts import FS, THRESHOLDS_UV, PADDING_SAMPLES, measure_windows, scenario
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
-from eeg_pilot import PARAMETERS
-from eeg_review import CRITERIA, usable_intervals
+from tactisense.preprocessing.eeg_artifacts import FS, THRESHOLDS_UV, PADDING_SAMPLES, measure_windows, scenario
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.preprocessing.eeg_pilot import PARAMETERS
+from tactisense.preprocessing.eeg_review import CRITERIA, usable_intervals
 
 
 POLICY = dict(

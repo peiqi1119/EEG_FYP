@@ -7,10 +7,10 @@ from pathlib import Path
 
 import numpy as np
 
-from eeg_artifacts import THRESHOLDS_UV, PADDING_SAMPLES
-from eeg_automated import classify, run, sha, strict_intervals
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
-from eeg_pilot import PARAMETERS
+from tactisense.preprocessing.eeg_artifacts import THRESHOLDS_UV, PADDING_SAMPLES
+from tactisense.preprocessing.eeg_automated import classify, run, sha, strict_intervals
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.preprocessing.eeg_pilot import PARAMETERS
 
 
 class AutomatedHandlingTests(unittest.TestCase):

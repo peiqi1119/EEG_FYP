@@ -8,9 +8,9 @@ import unittest
 import numpy as np
 from scipy.signal import welch, windows
 
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
-from eeg_all_data import sha
-from eeg_features import FEATURES, band_features, period_psd, run
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.preprocessing.eeg_all_data import sha
+from tactisense.features.eeg_features import FEATURES, band_features, period_psd, run
 
 
 class FeatureTests(unittest.TestCase):

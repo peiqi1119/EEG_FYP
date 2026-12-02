@@ -8,8 +8,8 @@ import numpy as np
 import scipy
 from scipy.signal import welch, windows
 
-from eeg_all_data import sha
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.preprocessing.eeg_all_data import sha
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
 
 FS = 128
 BANDS = (("delta", 1, 4), ("theta", 4, 8), ("alpha", 8, 13),

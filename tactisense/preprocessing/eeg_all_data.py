@@ -7,7 +7,7 @@ import os
 
 import numpy as np
 
-from eeg_audit import EEG_CHANNELS, read_csv, write_csv
+from tactisense.ingestion.eeg_audit import EEG_CHANNELS, read_csv, write_csv
 
 
 def sha(path):
