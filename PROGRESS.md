@@ -623,3 +623,37 @@ all report versions, numeric models, historical analysis runs and the existing
 Ridge-era JSON export were preserved. Empty folders/caches can be recreated;
 no unique research evidence was deleted. This cleanup has not been committed
 or pushed automatically.
+
+## Investigator-confirmed object names — 2026-12-03
+
+The investigator supplied the fixed identity mapping, expressed consistently
+as O01–O08 rather than presentation positions:
+
+| Code | Confirmed name |
+|---|---|
+| O01 | Fuzzy sticks |
+| O02 | Soft toy |
+| O03 | Ceramic object |
+| O04 | Glass object |
+| O05 | Perler bead board |
+| O06 | Sticky squishy toy |
+| O07 | Little Monster decompression toy with hair |
+| O08 | Slushie treasure-digging cup toy |
+
+The previous report inherited an incorrect name table from the original proposal.
+Names for O01, O02, O04, O06 and O08 were wrong; O03, O05 and O07 were unchanged.
+The [v3 Word draft](Report/FYP_REPORT_REVISED_DRAFT_v3.docx) corrects Table 3.2,
+its qualitative descriptions and the O02 pleasantness sentence. The original and
+v2 are retained as history, not current object-name references. The generator's
+catalog was corrected to avoid reproducing the same mistake.
+
+A fresh comparison of all 352 questionnaire/matched-EEG/analysis records found
+zero coded-identity/hash mismatches and zero rating mismatches. This establishes
+record consistency, not independent observation of the physical object touched.
+All 19 non-catalog Word tables are identical between v2 and v3; the 30 model MAEs
+and six corrected association candidates also match their CSV sources. Eight
+catalog rows, XML/media relationships and protected data/model/style hashes pass
+[read-back checks](data/derived/report_rewrite_v1/report_readback_validation_v3.json).
+Only the Word document XML changed between versions; all other OOXML parts were
+preserved. No trial recoding, statistics rerun, retraining, CSS change or public
+push was performed. Word-rendered pagination remains unverified.

@@ -16,7 +16,7 @@ purpose folders below; do not maintain duplicate root-level module collections.
 
 | Need | Location |
 |---|---|
-| Latest English Word report | [Revised report](../Report/FYP_REPORT_REVISED_DRAFT_v2.docx) |
+| Latest English Word report | [Corrected object-name report](../Report/FYP_REPORT_REVISED_DRAFT_v3.docx) |
 | Refreshed RQ2–RQ4 EEG statistics on ocular features | [Report statistics](../data/derived/report_ocular_statistics_v1/) |
 | Questionnaire object findings | [RQ1 outputs](../data/derived/rq1_questionnaire_objects_v1/) |
 | Questionnaire condition and gender findings | [Questionnaire comparisons](../data/derived/questionnaire_condition_gender_v1/) |
@@ -28,6 +28,13 @@ The JSON in [results/](../results/) is a user-exported prediction, not source co
 training data, an application folder or a new model. Preserve exports unless the
 user specifically wants their contents removed. Old run folders are not deemed
 duplicates merely because they have similar names.
+
+The investigator confirmed fixed object identities: O01 Fuzzy sticks; O02 Soft
+toy; O03 Ceramic object; O04 Glass object; O05 Perler bead board; O06 Sticky
+squishy toy; O07 Little Monster decompression toy with hair; O08 Slushie
+treasure-digging cup toy. These are identities, not presentation order. The
+original proposal and v2 draft contain a superseded name table; use v3. This
+label correction does not reassign trial IDs, alter ratings or refit models.
 
 ### Entry points and application
 
