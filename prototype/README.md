@@ -62,8 +62,10 @@ may otherwise keep the previous model. Restarting clears temporary session histo
 
 ## Demonstrate the application
 
-1. Click **Try a held-out example** to see actual EEG, six saved predictions,
-   and an optional comparison with the actual questionnaire scores.
+1. Select a held-out example and click **Try a held-out example** to see actual
+   EEG, six saved predictions, and an optional comparison with questionnaire
+   scores. The default model's three examples had the lowest average error
+   across the six ratings.
 2. Or upload one touch experiment: continuous EDF, 14 study EEG channels,
    128 Hz, microvolts, at most 32 MB and 600 seconds.
 3. Add an event CSV with `type,latency` columns, seconds, exactly one `touch`

@@ -1,5 +1,6 @@
 # The model checks these files byte for byte at startup.
 /data/** -text
+/data/raw_eeg/*.edf binary
 /tactisense/features/eeg_features.py -text
 /tactisense/ml/prototype_ocular_model.py -text
 /tactisense/preprocessing/eeg_ica_cleaning.py -text

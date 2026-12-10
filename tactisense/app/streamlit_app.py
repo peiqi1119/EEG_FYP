@@ -206,6 +206,8 @@ def workspace(engine, status):
             examples = {row['id']: row['label'] for row in status['examples']}
             example = st.selectbox('Or explore a held-out example', list(examples),
                                    format_func=examples.get, key='example')
+            if status.get('ocular_svr'):
+                st.caption('These examples had the lowest average error across the six ratings. See Research performance for results across all trials.')
             if st.button('Try a held-out example →', width='stretch', key='run_example'):
                 with st.spinner('Loading the original held-out prediction…'):
                     run_analysis(engine, example=example)

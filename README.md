@@ -35,8 +35,11 @@ use the app. Press **Ctrl+C** to stop it.
 
 ## 4. Try a prediction
 
-1. Select **Blindfolded · O01** and click **Try a held-out example**.
+1. Select **Eyes open · O04** and click **Try a held-out example**.
 2. Turn on **Compare with actual questionnaire ratings** to see the six saved
    held-out predictions alongside the recorded ratings.
+
+The three examples are ordered by lowest average error across the six ratings.
+See **Research performance** in the app for the results across all trials.
 
 For your own recording, follow the [EDF upload instructions](prototype/README.md#demonstrate-the-application).

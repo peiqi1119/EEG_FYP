@@ -31,6 +31,14 @@ MAX_BODY = 46 * 1024 * 1024
 MAX_SECONDS = 600
 STATIC = ROOT/'prototype'
 
+# Lowest six-rating MAE in the frozen participant-held-out ocular SVR results.
+# Keep these trial IDs in display order and bundle their corresponding EDFs.
+OCULAR_DEMO_TRIAL_IDS = (
+    'P022_eyes_open_T01_O04',
+    'P022_eyes_open_T06_O03',
+    'P016_blindfolded_T04_O05',
+)
+
 
 def decode_file(value):
     if not isinstance(value,str) or len(value)>((MAX_FILE+2)//3)*4:
@@ -166,9 +174,16 @@ class Prototype:
         for r in read_csv(mr/'predictions_private.csv'):
             if r['model']==self.target_models[r['dimension']]: self.replay.setdefault(r['trial_id'],{})[r['dimension']]=r
         self.performance=[{k:r[k] for k in ['dimension','model','mae_mean','rmse_mean']} for r in read_csv(mr/'performance_summary.csv')]
-        # Representative coded examples only; no filenames or subject names in API.
-        for condition,obj in [('blindfolded','O01'),('eyes_open','O01'),('blindfolded','O06')]:
-            row=next(r for r in metadata if r['condition']==condition and r['object_code']==obj)
+        # The example menu uses coded labels and keeps recording names private.
+        if ocular:
+            metadata_by_id = {row['trial_id']: row for row in metadata}
+            example_rows = [metadata_by_id[trial_id] for trial_id in OCULAR_DEMO_TRIAL_IDS]
+        else:
+            example_rows = [
+                next(row for row in metadata if row['condition'] == condition and row['object_code'] == obj)
+                for condition, obj in [('blindfolded', 'O01'), ('eyes_open', 'O01'), ('blindfolded', 'O06')]
+            ]
+        for row in example_rows:
             record=next(r for r in self.known[row['source_sha256']] if r['trial_id']==row['trial_id'])
             self.cases.append(record)
 
