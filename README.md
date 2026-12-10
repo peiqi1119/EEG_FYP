@@ -1,15 +1,19 @@
 # TactiSense — EEG FYP
 
-Run these steps in PowerShell on Windows. You’ll need **Git**, **Python 3.12**, and access to the GitHub repository.
+Run these steps in PowerShell on Windows. You’ll need **Git**, **Python 3.12**, and a GitHub account with access to the private repository.
 
-## 1. Get the source code
+## 1. Clone the application and demo files
 
 ```powershell
 git clone https://github.com/peiqi1119/ECG_FYP.git EEG_FYP
 Set-Location EEG_FYP
 ```
 
-If you already have the source code, open PowerShell in the folder containing `main.py`.
+The clone includes the trained model, supporting data, and all three built-in
+EEG examples. Keep the included `data` folder next to `main.py`.
+
+If you cloned the repository earlier, open PowerShell in the folder containing
+`main.py` and run `git pull` to get the demo files.
 
 ## 2. Install the dependencies
 
@@ -21,9 +25,6 @@ py -3.12 -m venv .venv
 Skip this step if the project already has a working `.venv`.
 
 ## 3. Start the app
-
-The private GitHub checkout includes the trained model and the files for
-the three built-in examples. Keep the `data` folder next to `main.py`.
 
 ```powershell
 & '.venv/Scripts/python.exe' main.py serve-prototype
