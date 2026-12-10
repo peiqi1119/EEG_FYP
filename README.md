@@ -1,10 +1,5 @@
 # TactiSense — EEG FYP
 
-An English-language, local Streamlit prototype and reproducible EEG research
-pipeline. Explanations in chat may be Chinese; project code and documentation
-remain English. This is offline research software, not a validated emotion
-detector, real-time EEG device application or clinical service.
-
 ## Start here
 
 | What you need | Open |
