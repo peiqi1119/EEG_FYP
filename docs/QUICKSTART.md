@@ -83,9 +83,9 @@ The tested interpreter is Python 3.12.10. Installation is not performed by the
 helper. The current ocular application requires the pinned optional ICA/ONNX
 dependencies as well as the core requirements. Do not replace a working
 environment simply to follow this example.
-Private data and saved numeric models are not downloaded from GitHub. Obtain
-authorized inputs separately; never publish questionnaires or raw EEG to make
-a source-only checkout appear complete.
+The private supervisor checkout includes the model and files needed for the
+built-in demo. Obtain any additional study inputs through the authorized
+research workflow.
 
 ## Research commands are not startup commands
 

@@ -41,9 +41,8 @@ Use the main EEG `.edf`, not a `.md.edf` companion without the required channels
 
 Install the pinned [preprocessing requirements](../requirements-preprocessing.txt)
 in the project environment; these include core dependencies and ICA/ONNX.
-The local uniform ocular-SVR numeric bundle is ready. A source-only GitHub checkout
-does not contain the private bundle, frozen dataset, original study recordings,
-timing manifests or historical ML outputs needed by the application.
+The private supervisor checkout includes the ocular-SVR numeric bundle, frozen
+inputs and three EDF recordings needed to run the built-in examples.
 
 To prepare another model, finish the existing data workflow first, then use an
 empty versioned directory:

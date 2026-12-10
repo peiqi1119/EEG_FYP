@@ -1,0 +1,59 @@
+{
+  "status": "computationally_verified_snapshot",
+  "trials": 352,
+  "participants": 22,
+  "gender_counts": {
+    "female": 11,
+    "male": 11
+  },
+  "condition_counts": {
+    "blindfolded": 176,
+    "eyes_open": 176
+  },
+  "source_cells_checked": 2112,
+  "source_mismatches": 0,
+  "original_eeg_hashes_checked": 352,
+  "confirmed_annotated_cells": 1,
+  "primary_predictors": 140,
+  "targets": 6,
+  "unmatched_trials": 0,
+  "excluded_trials": 0,
+  "target_missing_counts": {
+    "fear": 0,
+    "stress": 0,
+    "relaxation": 0,
+    "liking": 0,
+    "pleasantness": 0,
+    "comfort": 0
+  },
+  "ratings_joined": true,
+  "source_verification": "automated direct Word XML/table/cell comparison; not visual review",
+  "manually_verified": false,
+  "artifact_free_certification": false,
+  "final_scientific_approval": false,
+  "statistics_run": false,
+  "ml_run": false,
+  "snapshot_input_sha256": {
+    "participant_mapping": "51cbe329a11c8324b7537a8a348be10a6a2cb4f316691dbd61a54c9fb156312a",
+    "ratings": "350cc3983fdf9788612b1bef39fb15bbfaa6270a12af05f96c53635a2cb0e5ce",
+    "cell_audit": "cb6fe38e6d196e82e498c6cd3c05dc965080c5166a0baaafac8f7d040908f2b2",
+    "matches": "2b1babc412b993a1699d5185370c4f68a845d82a63769031ce6af0435667ed17",
+    "active_manifest": "9cbf392d42fa513eb33a9d8bef60e66eb6cd1bc92485d10bd9340eeb51015349",
+    "features": "aca97b1b873f632c24c584b2bb80232540c1e0f330402bad20200aa8d3802114",
+    "feature_metadata": "bce35e5ffe4eb93d9d2fb34762f72dfe0f237d855078c474a8b45e948a37b263",
+    "feature_schema": "35cef74bff74767523faa17540ce63859eb1a1024e0c8b01ebd1ade2ce052f93",
+    "feature_summary": "a1760bb55675657db25ef321fbc337e63708d7abab195e579a90726f856e1754",
+    "private_confirmations": "47a9e2703cfb4d0e9a7cbffa31ca650e754c557961839725538b086baa742431",
+    "verification_code": "67c3b4eaa4d11d30e9361e847485a4cbe0304e38ddeeb4317b69fe08917f969a",
+    "extractor_code": "d31e344e8b79b103a1e2b1447d017823f96b2d112b03cb572665a7f8de18ddc8"
+  },
+  "output_sha256": {
+    "predictors_private.csv": "b4bfcb6bb2a9a9acce78b6ec8864222b346a5070cfdb3d8775f6ebe56d57e530",
+    "targets_private.csv": "6593f8bf3d6798bca014f9ce2289883ee0e2d951cf73aa67613b7a7856c250cf",
+    "analysis_metadata_private.csv": "4669993fd9d7899a24b498dbac0e22db5cb07b3f7d20a868e042cf147693b633",
+    "source_verification_private.csv": "690febf5a7d0939c30cfd9ad77e95a68fc08d4330865860d20c2900d5c4cf34c",
+    "participants_frozen_private.csv": "51cbe329a11c8324b7537a8a348be10a6a2cb4f316691dbd61a54c9fb156312a",
+    "subjective_private.csv": "a5b966d97574b6e5f6ef02f79f269dbc2e15e64fcc4f1b176199f636b14da564",
+    "dataset_schema.json": "fca90e15e0ddb5e5a19822afd0baed6d0981ab54c3775d7316afab11ecda897e"
+  }
+}

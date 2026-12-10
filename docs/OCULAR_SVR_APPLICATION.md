@@ -62,9 +62,9 @@ Existing launch command:
 & '.venv/Scripts/python.exe' main.py serve-prototype
 ```
 
-Open <http://127.0.0.1:8501/>. No retraining is needed at startup. A source-only
-checkout lacks the private model/data; the pinned
-[preprocessing dependencies](../requirements-preprocessing.txt) are also required.
+Open <http://127.0.0.1:8501/>. The private supervisor checkout includes the
+model and demo data. Install the pinned
+[preprocessing dependencies](../requirements-preprocessing.txt) before startup.
 Do not install into an unrelated Python environment or expose the server publicly.
 
 Explicit reproduction requires fresh output folders:

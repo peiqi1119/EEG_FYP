@@ -11,11 +11,11 @@
   manifests, diagnostic records and saved numeric models.
 - [results/](../results/): existing user-exported application results.
 
-These locations are private and excluded from Git by the existing
-[ignore rules](../.gitignore). A local folder name is not a privacy guarantee;
-do not share recordings, questionnaires, model bundles or exports without the
-appropriate authorization. Chat-only personal explanations are not research
-method descriptions and should not be copied into reports or presentations.
+The private supervisor repository includes the authorized model, supporting data
+and three EDF recordings needed for the built-in demo. All other study inputs
+and outputs in these locations are excluded by the [ignore rules](../.gitignore).
+Keep the repository private and share demo data only with authorized recipients.
+Chat-only personal explanations should stay out of research reports and presentations.
 
 ## Preserve frozen evidence; remove only confirmed disposable material
 

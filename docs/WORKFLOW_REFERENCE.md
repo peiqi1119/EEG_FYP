@@ -25,9 +25,8 @@ ratings, inspect historical benchmark errors, and export a result JSON.
 ```
 
 Open <http://127.0.0.1:8501/>. See [prototype instructions](../prototype/README.md)
-for input requirements, private model preparation and restart steps. The current
-local model bundle is not committed to Git. A source-only checkout requires the
-private frozen dataset, original recordings and existing evaluation outputs.
+for input requirements, model preparation and restart steps. The private
+supervisor checkout includes the current model and inputs for the built-in demo.
 
 The current app uses SVR for Fear, Stress, Relaxation and Pleasantness, and Random
 Forest for Liking and Comfort. Families were selected after inspecting the existing
