@@ -5,7 +5,7 @@ Run these steps in PowerShell on Windows. You’ll need **Git**, **Python 3.12**
 ## 1. Clone the application and demo files
 
 ```powershell
-git clone https://github.com/peiqi1119/ECG_FYP.git EEG_FYP
+git clone https://github.com/peiqi1119/EEG_FYP.git
 Set-Location EEG_FYP
 ```
 
