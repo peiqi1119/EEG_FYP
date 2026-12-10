@@ -123,7 +123,6 @@ excluding trials or presenting an automated warning as a validated artifact labe
 | [.gitignore](../.gitignore) | Existing private-data, environment and output exclusions |
 | [PROGRESS.md](../PROGRESS.md) | Aggregate progress with evidence and limitations |
 | [IMPLEMENTATION_TRACKER.md](../IMPLEMENTATION_TRACKER.md) | Detailed local/private tracker; not intended for a public checkout |
-| [start_streamlit.txt](../scripts/start_streamlit.txt) | Existing user-owned launch note; moved without changing its instructions |
 | [data/](../data/) | Private inputs, local corrections, derived results and numeric model bundles |
 | [Report/](../Report/) | Original report and separate Word drafts; preserved |
 | [results/](../results/) | User-exported demonstration results; preserved |

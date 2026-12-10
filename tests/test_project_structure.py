@@ -34,7 +34,6 @@ class ProjectStructureTests(unittest.TestCase):
         from tactisense.preprocessing.eeg_review import REVIEW_TEMPLATE
         self.assertEqual(REVIEW_TEMPLATE, ROOT / 'prototype/review_page.html')
         self.assertIn('__REVIEW_DATA__', REVIEW_TEMPLATE.read_text(encoding='utf-8'))
-        self.assertTrue((ROOT / 'scripts/start_streamlit.txt').is_file())
         self.assertFalse((ROOT / 'review_page.html').exists())
         self.assertFalse((ROOT / 'start_streamlit.txt').exists())
 

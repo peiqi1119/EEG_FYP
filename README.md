@@ -151,7 +151,7 @@ compatible. Internal imports now use `tactisense.*` (see the project map).
 `tactisense/` is the single importable source package inside this project, not a
 second project or dataset. Do not create parallel root-level preprocessing or
 feature folders; use the existing package subfolders. Page templates belong in
-`prototype/`, and operation helpers and the personal launch note in `scripts/`.
+`prototype/` and operation helpers belong in `scripts/`.
 Research data, numeric models and historical outputs have not been relocated or
 recomputed. Organization is not a new artifact-cleaning implementation.
 

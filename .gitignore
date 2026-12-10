@@ -19,6 +19,7 @@ Thumbs.db
 data/
 # Detailed source reports and participant-level implementation notes stay local.
 Report/
+/RDS_TeoPeiQi_Fulltext_originalityReport.pdf
 IMPLEMENTATION_TRACKER.md
 
 # Generated/intermediate analysis outputs

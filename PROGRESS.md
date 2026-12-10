@@ -612,7 +612,7 @@ placeholders were removed after confirming they contained no files.
 The optional review template moved to
 [prototype/review_page.html](prototype/review_page.html); its loader and a
 relocation regression test were updated. The existing personal launch note
-moved to [scripts/start_streamlit.txt](scripts/start_streamlit.txt), preserving
+moved to `scripts/start_streamlit.txt`, preserving
 its instructions. The overview and [project map](docs/PROJECT_MAP.md) identify
 current report results separately from historical filter-only records.
 
