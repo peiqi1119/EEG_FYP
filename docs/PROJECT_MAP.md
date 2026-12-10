@@ -16,7 +16,7 @@ purpose folders below; do not maintain duplicate root-level module collections.
 
 | Need | Location |
 |---|---|
-| Latest English Word report | [Corrected object-name report](../Report/FYP_REPORT_REVISED_DRAFT_v3.docx) |
+| Latest English Word report | `RDS_TeoPeiQi_Report` (kept locally) |
 | Refreshed RQ2–RQ4 EEG statistics on ocular features | [Report statistics](../data/derived/report_ocular_statistics_v1/) |
 | Questionnaire object findings | [RQ1 outputs](../data/derived/rq1_questionnaire_objects_v1/) |
 | Questionnaire condition and gender findings | [Questionnaire comparisons](../data/derived/questionnaire_condition_gender_v1/) |
