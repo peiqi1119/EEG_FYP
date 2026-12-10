@@ -18,13 +18,55 @@ detector, real-time EEG device application or clinical service.
 
 ## Run the prototype
 
-From PowerShell in the project root, using the existing virtual environment:
+### 1. Get the source code
+
+On Windows, install Git and Python 3.12, then run these commands in PowerShell:
+
+```powershell
+git clone https://github.com/peiqi1119/ECG_FYP.git EEG_FYP
+Set-Location EEG_FYP
+```
+
+If you already have the project locally, open PowerShell in its root directory.
+
+### 2. Set up Python and check the source
+
+Create the virtual environment and install the pinned dependencies. If you
+already have a working project environment, skip the first two commands.
+
+```powershell
+py -3.12 -m venv .venv
+& '.venv/Scripts/python.exe' -m pip install -r requirements-preprocessing.txt
+& '.venv/Scripts/python.exe' -m pip check
+& '.venv/Scripts/python.exe' -m unittest discover -s tests -v
+```
+
+The tests use synthetic inputs and can run from the GitHub checkout.
+
+### 3. Set up the research demo
+
+The prediction workflow requires authorized local research files. Obtain the
+prepared project runtime files from the project author and preserve their
+relative paths under `data/`. The app needs the default model bundle at
+`data/derived/prototype_ocular_svr_v1/`, the matching frozen analysis and
+evaluation files referenced by the manifests, and the trial timing manifest
+under `data/derived/eeg_timing_v3/`. The built-in examples also require their
+original EDF recordings under `data/raw_eeg/`. GitHub provides the source code
+and synthetic tests. Use the authorized local copy for the research demo.
+
+### 4. Launch and try a prediction
+
+From the project root:
 
 ```powershell
 & '.venv/Scripts/python.exe' main.py serve-prototype
 ```
 
 Open <http://127.0.0.1:8501/> and keep the terminal running. Ctrl+C stops it.
+In the app, select **Blindfolded · O01**, click **Try a held-out example**, and
+enable **Compare with actual questionnaire ratings** to see the six predictions
+alongside the recorded ratings. For the EDF upload workflow, follow the
+[prototype guide](prototype/README.md#demonstrate-the-application).
 An optional location-independent Python helper is also available:
 
 ```powershell
